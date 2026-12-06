@@ -2,7 +2,9 @@
 rem Installs the provider to "%ProgramFiles%\HtmlThumbProvider", registers it machine-wide,
 rem clears the Explorer thumbnail cache and restarts Explorer. Run as administrator.
 setlocal
-set "SRC=%~dp0build\HtmlThumbProvider.dll"
+rem Release zip: DLL next to this script. Source tree: build\ output.
+set "SRC=%~dp0HtmlThumbProvider.dll"
+if not exist "%SRC%" set "SRC=%~dp0build\HtmlThumbProvider.dll"
 set "DEST=%ProgramFiles%\HtmlThumbProvider"
 
 net session >nul 2>&1 || (echo This script must run as administrator. & exit /b 1)

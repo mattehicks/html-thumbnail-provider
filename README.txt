@@ -30,6 +30,11 @@ Requirements
 - To build: Visual Studio 2019+ or Build Tools with the "MSVC x64/x86 build tools"
   component
 
+Install from a release
+----------------------
+Download HtmlThumbProvider-<version>-x64.zip from the GitHub Releases page,
+extract it, and run install.cmd from an elevated prompt. uninstall.cmd removes it.
+
 Build / install / remove (from an elevated prompt)
 --------------------------------------------------
   build.cmd                 -> build\HtmlThumbProvider.dll, build\thumbtest.exe
