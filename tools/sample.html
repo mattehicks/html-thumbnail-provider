@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thumbnail test page</title>
+<style>
+  body { margin: 0; font-family: Segoe UI, sans-serif; background: #0f172a; color: #e2e8f0; }
+  header { background: linear-gradient(90deg, #2563eb, #7c3aed); padding: 48px 64px; }
+  header h1 { margin: 0; font-size: 64px; }
+  header p { margin: 8px 0 0; font-size: 24px; opacity: .85; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; padding: 48px 64px; }
+  .card { background: #1e293b; border-radius: 16px; padding: 32px; font-size: 22px; }
+  .card b { display: block; font-size: 48px; color: #38bdf8; }
+  #js { color: #facc15; }
+</style>
+</head>
+<body>
+<header>
+  <h1>HTML Thumbnail Provider</h1>
+  <p>Rendered by headless Edge &middot; <span id="js">JS not run</span></p>
+</header>
+<div class="grid">
+  <div class="card"><b>1280</b>viewport width</div>
+  <div class="card"><b>960</b>viewport height</div>
+  <div class="card"><b>2 s</b>virtual time budget</div>
+</div>
+<script>
+  setTimeout(function () { document.getElementById('js').textContent = 'JS ran (timer fired)'; }, 500);
+</script>
+</body>
+</html>
